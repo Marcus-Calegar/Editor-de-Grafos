@@ -1,0 +1,1 @@
+# _Editor de Grafos 2026.1 (C#)
